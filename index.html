@@ -1,0 +1,252 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fórmula 1</title>
+   <link href="main.css" rel="stylesheet"></link>
+</head>
+<body>
+
+  <header>
+    <h1>Fórmula 1</h1>
+    <p>Velocidad, adrenalina y emoción en la pista</p>
+  </header>
+
+  
+
+  
+  <section>
+    <h2>Equipos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="img/F1_ Aumentam rumores sobre possível parceria entre Ford e Red Bull.jpg" alt="Red Bull Racing">
+        <h3>Red Bull Racing</h3>
+      </div>
+      <div class="card">
+        <img src="img/Gamersrocks.jpg" alt="Ferrari">
+        <h3>Ferrari</h3>
+      </div>
+      <div class="card">
+        <img src="img/4260d2ff-3091-4d73-8b85-ec832045782b.jpg" alt="Mercedes">
+        <h3>Mercedes</h3>
+      </div>
+      <div class="card">
+        <img src="img/Download McLaren Brand Logo Car Symbol Name Orange Design British Automobile Vector Illustration With Black Background.jpg" alt="McLaren">
+        <h3>McLaren</h3>
+      </div>
+    </div>
+  </section>
+
+  
+  <section>
+    <h2>Pilotos Destacados</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="img/Max Verstappen (2).jpg" alt="Max Verstappen">
+        <h3>Max Verstappen</h3>
+      </div>
+      <div class="card">
+        <img src="img/7df0e9ff-a2a4-48c7-8061-d981a3279dda.jpg" alt="Charles Leclerc">
+        <h3> Lewis Hamilton</h3>
+      </div>
+      <div class="card">
+        <img src="img/048aab2f-048d-4bf8-a0f4-24e17ec50cac.jpg" alt="Lewis Hamilton">
+        <h3>Charles Leclerc</h3>
+      </div>
+      <div class="card">
+        <img src="img/Lando Norris (1).jpg" alt="Lando Norris">
+        <h3>Lando Norris</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Fórmula 1 — Todos los derechos reservados a daniss
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+=======
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fórmula 1</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", "Times New Roman", serif;
+      font-style: italic;
+      background-color: #ffcccc; /* rojo claro */
+      color: #222;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #a30000;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    /* Carrusel */
+    .carousel {
+      position: relative;
+      width: 100%;
+      max-width: 1200px;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 12s infinite;
+    }
+
+    .slides img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0%); }
+      30% { transform: translateX(0%); }
+      35% { transform: translateX(-100%); }
+      65% { transform: translateX(-100%); }
+      70% { transform: translateX(-200%); }
+      100% { transform: translateX(-200%); }
+    }
+
+    /* Secciones */
+    section {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2em;
+      color: #a30000;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #a30000;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fórmula 1</h1>
+    <p>Velocidad, adrenalina y emoción en la pista</p>
+  </header>
+
+  
+
+  
+  <section>
+    <h2>Equipos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="img/F1_ Aumentam rumores sobre possível parceria entre Ford e Red Bull.jpg" alt="Red Bull Racing">
+        <h3>Red Bull Racing</h3>
+      </div>
+      <div class="card">
+        <img src="img/Gamersrocks.jpg" alt="Ferrari">
+        <h3>Ferrari</h3>
+      </div>
+      <div class="card">
+        <img src="img/4260d2ff-3091-4d73-8b85-ec832045782b.jpg" alt="Mercedes">
+        <h3>Mercedes</h3>
+      </div>
+      <div class="card">
+        <img src="img/Download McLaren Brand Logo Car Symbol Name Orange Design British Automobile Vector Illustration With Black Background.jpg" alt="McLaren">
+        <h3>McLaren</h3>
+      </div>
+    </div>
+  </section>
+
+  
+  <section>
+    <h2>Pilotos Destacados</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="img/Max Verstappen (2).jpg" alt="Max Verstappen">
+        <h3>Max Verstappen</h3>
+      </div>
+      <div class="card">
+        <img src="img/7df0e9ff-a2a4-48c7-8061-d981a3279dda.jpg" alt="Charles Leclerc">
+        <h3> Lewis Hamilton</h3>
+      </div>
+      <div class="card">
+        <img src="img/048aab2f-048d-4bf8-a0f4-24e17ec50cac.jpg" alt="Lewis Hamilton">
+        <h3>Charles Leclerc</h3>
+      </div>
+      <div class="card">
+        <img src="img/Lando Norris (1).jpg" alt="Lando Norris">
+        <h3>Lando Norris</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Fórmula 1 — Todos los derechos reservados a daniss
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+>>>>>>> 058343c2ea43ff0b2d55adcba31b25c1c945f537
